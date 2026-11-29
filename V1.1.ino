@@ -1,4 +1,4 @@
-//Works for Integration of all modules except vocie
+//Works for Integration of all modules except voice
 
 #include <SPI.h>
 #include <Adafruit_GFX.h>
